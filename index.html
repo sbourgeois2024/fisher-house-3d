@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Fisher House Only - 3D Viewer</title>
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+  <style>
+    body { margin: 0; background: #111; }
+    model-viewer { width: 100vw; height: 100vh; }
+  </style>
+</head>
+<body>
+  <model-viewer
+    src="fisher_house_only.glb"
+    alt="Fisher House 3D Model"
+    camera-controls
+    auto-rotate
+    exposure="1.0"
+    style="background-color: #222">
+  </model-viewer>
+</body>
+</html>
